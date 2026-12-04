@@ -78,7 +78,7 @@ public final class ModItems {
 	public static final DeferredHolder<Item, Item> DIAMOND_PAXEL = REGISTRY.register("diamond_paxel", () -> new BasePaxelItem(Tiers.DIAMOND));
 	public static final DeferredHolder<Item, Item> FLINT_PAXEL = REGISTRY.register("flint_paxel", () -> new BasePaxelItem(ModItemTier.FLINT));
 	public static final DeferredHolder<Item, Item> EMERALD_PAXEL = REGISTRY.register("emerald_paxel", () -> new BasePaxelItem(ModItemTier.EMERALD));
-	public static final DeferredHolder<Item, Item> NETHERITE_PAXEL = REGISTRY.register("netherite_paxel", () -> new BasePaxelItem(Tiers.NETHERITE));
+	public static final DeferredHolder<Item, Item> NETHERITE_PAXEL = REGISTRY.register("netherite_paxel", () -> new BasePaxelItem(Tiers.NETHERITE, Item.Properties::fireResistant));
 
 	public static final DeferredHolder<Item, Item> WOODEN_SICKLE = REGISTRY.register("wooden_sickle", () -> new BaseSickleItem(Tiers.WOOD, 1));
 	public static final DeferredHolder<Item, Item> STONE_SICKLE = REGISTRY.register("stone_sickle", () -> new BaseSickleItem(Tiers.STONE, 1));
@@ -87,7 +87,7 @@ public final class ModItems {
 	public static final DeferredHolder<Item, Item> DIAMOND_SICKLE = REGISTRY.register("diamond_sickle", () -> new BaseSickleItem(Tiers.DIAMOND, 3));
 	public static final DeferredHolder<Item, Item> FLINT_SICKLE = REGISTRY.register("flint_sickle", () -> new BaseSickleItem(ModItemTier.FLINT, 1));
 	public static final DeferredHolder<Item, Item> EMERALD_SICKLE = REGISTRY.register("emerald_sickle", () ->  new BaseSickleItem(ModItemTier.EMERALD, 3));
-	public static final DeferredHolder<Item, Item> NETHERITE_SICKLE = REGISTRY.register("netherite_sickle", () -> new BaseSickleItem(Tiers.NETHERITE, 3));
+	public static final DeferredHolder<Item, Item> NETHERITE_SICKLE = REGISTRY.register("netherite_sickle", () -> new BaseSickleItem(Tiers.NETHERITE, 3, Item.Properties::fireResistant));
 
 	public static final DeferredHolder<Item, Item> WOODEN_SCYTHE = REGISTRY.register("wooden_scythe", () -> new BaseScytheItem(Tiers.WOOD, 1));
 	public static final DeferredHolder<Item, Item> STONE_SCYTHE = REGISTRY.register("stone_scythe", () -> new BaseScytheItem(Tiers.STONE, 1));
@@ -96,5 +96,5 @@ public final class ModItems {
 	public static final DeferredHolder<Item, Item> DIAMOND_SCYTHE = REGISTRY.register("diamond_scythe", () -> new BaseScytheItem(Tiers.DIAMOND, 3));
 	public static final DeferredHolder<Item, Item> FLINT_SCYTHE = REGISTRY.register("flint_scythe", () -> new BaseScytheItem(ModItemTier.FLINT, 1));
 	public static final DeferredHolder<Item, Item> EMERALD_SCYTHE = REGISTRY.register("emerald_scythe", () -> new BaseScytheItem(ModItemTier.EMERALD, 3));
-	public static final DeferredHolder<Item, Item> NETHERITE_SCYTHE = REGISTRY.register("netherite_scythe", () -> new BaseScytheItem(Tiers.NETHERITE, 3));
+	public static final DeferredHolder<Item, Item> NETHERITE_SCYTHE = REGISTRY.register("netherite_scythe", () -> new BaseScytheItem(Tiers.NETHERITE, 3, Item.Properties::fireResistant));
 }
