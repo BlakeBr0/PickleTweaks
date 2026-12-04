@@ -81,7 +81,7 @@ public final class ModItems {
 	public static final RegistryObject<Item> DIAMOND_PAXEL = register("diamond_paxel", () -> new BasePaxelItem(Tiers.DIAMOND));
 	public static final RegistryObject<Item> FLINT_PAXEL = register("flint_paxel", () -> new BasePaxelItem(ModItemTier.FLINT));
 	public static final RegistryObject<Item> EMERALD_PAXEL = register("emerald_paxel", () -> new BasePaxelItem(ModItemTier.EMERALD));
-	public static final RegistryObject<Item> NETHERITE_PAXEL = register("netherite_paxel", () -> new BasePaxelItem(Tiers.NETHERITE));
+	public static final RegistryObject<Item> NETHERITE_PAXEL = register("netherite_paxel", () -> new BasePaxelItem(Tiers.NETHERITE, Item.Properties::fireResistant));
 
 	public static final RegistryObject<Item> WOODEN_SICKLE = register("wooden_sickle", () -> new BaseSickleItem(Tiers.WOOD, 1));
 	public static final RegistryObject<Item> STONE_SICKLE = register("stone_sickle", () -> new BaseSickleItem(Tiers.STONE, 1));
@@ -89,8 +89,8 @@ public final class ModItems {
 	public static final RegistryObject<Item> GOLDEN_SICKLE = register("golden_sickle", () -> new BaseSickleItem(Tiers.GOLD, 2));
 	public static final RegistryObject<Item> DIAMOND_SICKLE = register("diamond_sickle", () -> new BaseSickleItem(Tiers.DIAMOND, 3));
 	public static final RegistryObject<Item> FLINT_SICKLE = register("flint_sickle", () -> new BaseSickleItem(ModItemTier.FLINT, 1));
-	public static final RegistryObject<Item> EMERALD_SICKLE = register("emerald_sickle", () ->  new BaseSickleItem(ModItemTier.EMERALD, 3));
-	public static final RegistryObject<Item> NETHERITE_SICKLE = register("netherite_sickle", () -> new BaseSickleItem(Tiers.NETHERITE, 3));
+	public static final RegistryObject<Item> EMERALD_SICKLE = register("emerald_sickle", () -> new BaseSickleItem(ModItemTier.EMERALD, 3));
+	public static final RegistryObject<Item> NETHERITE_SICKLE = register("netherite_sickle", () -> new BaseSickleItem(Tiers.NETHERITE, 3, Item.Properties::fireResistant));
 
 	public static final RegistryObject<Item> WOODEN_SCYTHE = register("wooden_scythe", () -> new BaseScytheItem(Tiers.WOOD, 1));
 	public static final RegistryObject<Item> STONE_SCYTHE = register("stone_scythe", () -> new BaseScytheItem(Tiers.STONE, 1));
@@ -99,7 +99,7 @@ public final class ModItems {
 	public static final RegistryObject<Item> DIAMOND_SCYTHE = register("diamond_scythe", () -> new BaseScytheItem(Tiers.DIAMOND, 3));
 	public static final RegistryObject<Item> FLINT_SCYTHE = register("flint_scythe", () -> new BaseScytheItem(ModItemTier.FLINT, 1));
 	public static final RegistryObject<Item> EMERALD_SCYTHE = register("emerald_scythe", () -> new BaseScytheItem(ModItemTier.EMERALD, 3));
-	public static final RegistryObject<Item> NETHERITE_SCYTHE = register("netherite_scythe", () -> new BaseScytheItem(Tiers.NETHERITE, 3));
+	public static final RegistryObject<Item> NETHERITE_SCYTHE = register("netherite_scythe", () -> new BaseScytheItem(Tiers.NETHERITE, 3, Item.Properties::fireResistant));
 
 	private static RegistryObject<Item> register(String name) {
 		return register(name, BaseItem::new);
